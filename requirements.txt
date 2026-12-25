@@ -2,3 +2,4 @@ pyTelegramBotAPI
 psutil
 requests
 Flask
+python-dotenv
